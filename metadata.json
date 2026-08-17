@@ -1,0 +1,6 @@
+{
+  "name": "Hinglish Book Reader",
+  "description": "Smart bilingual book reader for EPUBs, PDFs, and text with interlinear Hinglish vocabulary glosses, word explanations, and chapter summaries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
